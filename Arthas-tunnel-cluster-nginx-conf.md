@@ -10,7 +10,7 @@
                     end
                 end
             }
-            proxy_pass http://$target:17777;
+            proxy_pass http://$target:7777;
             proxy_read_timeout 300s;
             proxy_send_timeout 300s;
             proxy_set_header Host $host;
